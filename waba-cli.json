@@ -1,12 +1,12 @@
 {
-    "version": "0.2.9",
+    "version": "0.2.10",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/waba-cli/releases/download/v0.2.9/waba-cli_0.2.9_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/waba-cli/releases/download/v0.2.10/waba-cli_0.2.10_windows_amd64.zip",
             "bin": [
                 "waba.exe"
             ],
-            "hash": "1ca277208d07f6a907c3aa3863a404966ec3f2956352b17a5516915d63134e7a"
+            "hash": "f9399701b7eb769d6709fbf567af9da328c36ef0332134906e5754e4157e96f6"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/waba-cli",
